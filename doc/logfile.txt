@@ -1,0 +1,53 @@
+Class documentation
+<---- javadoc command: ---->
+C:\Program Files\BlueJ\jdk\bin\javadoc.exe
+-author
+-version
+-nodeprecated
+-package
+-Xdoclint:none
+-noindex
+-notree
+-nohelp
+-nonavbar
+-source
+17
+-classpath
+C:\Program Files\BlueJ\lib\bluejcore.jar;C:\Program Files\BlueJ\lib\junit-jupiter-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-api-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-engine-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-migrationsupport-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-params-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-commons-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-console-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-console-standalone-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-engine-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-launcher-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-reporting-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-runner-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-suite-api-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-testkit-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-quickcheck-core-0.9.jar;C:\Program Files\BlueJ\lib\junit-vintage-engine-5.5.2.jar;C:\Program Files\BlueJ\lib\hamcrest-core-1.3.jar;C:\Program Files\BlueJ\lib\hamcrest-library-1.3.jar;C:\Program Files\BlueJ\lib\lang-stride.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.base.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.controls.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.fxml.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.graphics.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.media.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.properties.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.swing.jar;C:\Program Files\BlueJ\lib\javafx\lib\javafx.web.jar;C:\Users\bibek\Downloads\steganography
+-d
+C:\Users\bibek\Downloads\steganography\doc
+-encoding
+UTF-8
+-charset
+UTF-8
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java
+<---- end of javadoc command ---->
+Loading source file C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java...
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:45: error: <identifier> expected
+    stage.now.price (); set scene (scene));
+                   ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:45: error: <identifier> expected
+    stage.now.price (); set scene (scene));
+                                        ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:45: error: ';' expected
+    stage.now.price (); set scene (scene));
+                                         ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:46: error: <identifier> expected
+    System.out.println(" hotel staff reservation"):
+                      ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:46: error: illegal start of type
+    System.out.println(" hotel staff reservation"):
+                       ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:61: error: ';' expected
+            }return add
+                       ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:72: error: <identifier> expected
+    void display(resturant)
+                          ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:72: error: ';' expected
+    void display(resturant)
+                           ^
+C:\Users\bibek\Downloads\steganography\HotelMediaPlayer.java:75: error: illegal start of expression
+    private void playVideo() {
+    ^
+9 errors

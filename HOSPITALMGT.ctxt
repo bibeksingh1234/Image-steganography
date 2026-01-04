@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=HOSPITALMGT
+comment1.params=
+comment1.target=void\ new_staff()
+comment2.params=
+comment2.target=void\ staff_info()
+comment3.params=args
+comment3.target=void\ main(java.lang.String[])
+numComments=4
